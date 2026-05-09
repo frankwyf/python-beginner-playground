@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Lights Off Solution</title>
+  <style>
+    body { font-family: sans-serif; }
+    .grid { display: grid; grid-template-columns: repeat(4, 60px); gap: 8px; }
+    .cell { width: 60px; height: 60px; border: 1px solid #333; background: #f1c40f; cursor: pointer; }
+    .off { background: #2c3e50; }
+  </style>
+</head>
+<body>
+  <h1>Lights Off Solution</h1>
+  <button id="reset">Reset</button>
+  <p>Moves: <span id="moves">0</span></p>
+  <div id="grid" class="grid"></div>
+  <script>
+    const gridEl = document.getElementById("grid");
+    const movesEl = document.getElementById("moves");
+    const resetBtn = document.getElementById("reset");
+    let moves = 0;
+
+    function build() {
+      gridEl.innerHTML = "";
+      moves = 0;
+      movesEl.textContent = String(moves);
+      for (let i = 0; i < 16; i++) {
+        const cell = document.createElement("div");
+        cell.className = "cell";
+        cell.addEventListener("click", () => {
+          cell.classList.toggle("off");
+          moves += 1;
+          movesEl.textContent = String(moves);
+        });
+        gridEl.appendChild(cell);
+      }
+    }
+
+    resetBtn.addEventListener("click", build);
+    build();
+  </script>
+</body>
+</html>

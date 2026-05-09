@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local or sensitive data
+*.zip
+*.pdf
+*.docx
+*.mp4
+
+# Generated outputs
+outputs/
+
+# Private local materials (do not publish)
+legacy/
