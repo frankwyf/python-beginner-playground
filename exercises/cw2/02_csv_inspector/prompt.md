@@ -9,5 +9,5 @@ Implement a CSV utility class with methods:
 
 Reference originals:
 
-- `legacy/cw2/leopard.py`
-- `legacy/cw2/test_leopard.py`
+- `starter.py` in this folder for your implementation
+- `solution.py` in this folder for one reference answer

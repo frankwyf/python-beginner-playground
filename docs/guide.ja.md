@@ -11,7 +11,14 @@ PowerShell:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+PowerShell で有効化がブロックされる場合:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
 ## 2. 学習ルート
@@ -35,4 +42,13 @@ python -m unittest discover -s tests -p "test_*.py"
 
 ## 4. 旧コード
 
-元の課題コードは `legacy/` に移行済みで、比較学習に使えます。
+このリポジトリには、公開可能な演習とモジュールのみを収録しています。
+
+移行の詳細は以下を参照してください：
+
+- `docs/migration_map.md`
+- `docs/migration_notes.md`
+
+## 5. ライセンス
+
+MIT License。`LICENSE` を参照してください。

@@ -7,7 +7,7 @@ Build plotting functions:
 
 Use these files to practice:
 
-- `legacy/cw2/student.csv`
-- `legacy/cw2/fide2021.csv`
+- `data/sample_people.csv` (categorical columns like `role`, `city`)
+- your own two-column numeric CSV for scatter plot practice
 
 You can save figures to `outputs/`.

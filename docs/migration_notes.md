@@ -10,6 +10,7 @@ Original practice files were reviewed from:
 
 - Core algorithm ideas and beginner exercises.
 - Data processing and plotting concepts.
+- Reusable modules under `src/beginner_playground/` with unit tests.
 
 ## What was excluded
 
@@ -25,3 +26,9 @@ Original practice files were reviewed from:
 - Added tests and package layout under `src/`.
 - Replaced hardcoded script entry behavior with importable functions.
 - Added synthetic datasets in `data/`.
+
+## Current repository policy
+
+- This repository does not include private coursework archives.
+- It keeps only open-source-safe exercises, sample data, and refactored code.
+- License metadata is MIT in both `pyproject.toml` and `LICENSE`.

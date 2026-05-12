@@ -1,38 +1,31 @@
 # Migration Map
 
-This file maps original coursework practice files to the new repository.
+This file maps coursework topics to the current open-source-safe repository structure.
 
-## From cw 1
+## Coursework 1 -> CW1 exercises and reusable modules
 
-- `cw 1/cwk1a.py` -> `legacy/cw1/cwk1a.py` and `exercises/cw1/01_tax_income`
-- `cw 1/cwk1b.py` -> `legacy/cw1/cwk1b.py` and `exercises/cw1/02_extended_vigenere`
-- `cw 1/cwk1c.py` -> `legacy/cw1/cwk1c.py` and `exercises/cw1/03_count_occurrences`
-- `cw 1/cwk1d.py` and `cw 1/game of life.py` -> `legacy/cw1/*` and `exercises/cw1/04_game_of_life`
-- `cw 1/cwk1e.py` and `cw 1/word search.py` -> `legacy/cw1/*` and `exercises/cw1/05_word_search`
-- `cw 1/Spyder.launch.pyw` -> `legacy/cw1/Spyder.launch.pyw`
+- tax and basic loops -> `exercises/cw1/01_tax_income`, `src/beginner_playground/basics.py`, `tests/test_basics.py`
+- extended vigenere -> `exercises/cw1/02_extended_vigenere`, `src/beginner_playground/cipher.py`, `tests/test_cipher.py`
+- counting/search basics -> `exercises/cw1/03_count_occurrences`
+- game of life -> `exercises/cw1/04_game_of_life`, `src/beginner_playground/game_of_life.py`, `tests/test_word_search_and_life.py`
+- word search -> `exercises/cw1/05_word_search`, `src/beginner_playground/word_search.py`, `tests/test_word_search_and_life.py`
 
-## From cw 2
+## Coursework 2 -> CW2 exercises, CSV tools, and data files
 
-- `cw 2/file01.py` -> `legacy/cw2/file01.py`, `legacy/cw2/file01_cw2.py` and `exercises/cw2/01_string_file_tools`
-- `cw 2/final work/file01.py` -> `legacy/cw2/file01_final_work.py`
-- `cw 2/final work/leopard.py` -> `legacy/cw2/leopard.py` and `exercises/cw2/02_csv_inspector`
-- `cw 2/visualise_data.py` -> `legacy/cw2/visualise_data.py`, `legacy/cw2/visualise_data_cw2.py` and `exercises/cw2/03_visualisation`
-- `cw 2/final work/visualise_data.py` -> `legacy/cw2/visualise_data_final_work.py`
-- `cw 2/test_leopard.py`, `cw 2/final work/test_file01.py` -> `legacy/cw2/*`
-- Data files (`diabetes_data.csv`, `fide2021.csv`, `student.csv`, `no_header.csv`, `traffic_data.txt`, `test1.txt`, `test2.txt`, `a.csv`) -> `legacy/cw2/*`
-- Versioned duplicates preserved as `*_cw2.*` and `*_final_work.*`
+- string/file tools -> `exercises/cw2/01_string_file_tools`
+- csv inspector -> `exercises/cw2/02_csv_inspector`, `src/beginner_playground/csv_tools.py`, `tests/test_csv_tools.py`
+- visualization basics -> `exercises/cw2/03_visualisation`, `src/beginner_playground/visualization.py`
+- sample data for exercises -> `data/sample_people.csv`, `data/sample_traffic.txt`
 
-## From cw3
+## Coursework 3 -> CW3 exercises and plotting/report practice
 
-- `cw3/diabetes.py` -> `legacy/cw3/diabetes.py` and `exercises/cw3/01_diabetes_report`
-- `cw3/line plot.py` -> `legacy/cw3/line plot.py` and `exercises/cw3/02_line_plot`
-- `cw3/测试程序/test.py` -> `legacy/cw3/test_program/test.py` and `exercises/cw3/03_html_table`
-- `cw3/lights_off.html` -> `legacy/cw3/lights_off.html` and `exercises/cw3/04_lights_off`
-- `cw3/example.html`, `cw3/测试程序/oct.html` -> `legacy/cw3/*`
-- Data and image files (`diabetes_data.csv`, `cases_oct.csv`, `show_*.jpg`) -> `legacy/cw3/*`
+- diabetes report -> `exercises/cw3/01_diabetes_report`
+- line plot -> `exercises/cw3/02_line_plot`
+- html table -> `exercises/cw3/03_html_table`
+- lights off webpage -> `exercises/cw3/04_lights_off`
 
 ## Intentionally excluded
 
 - assignment PDFs/docx/zip files
-- `cw3/learning material/` full mirror files (third-party teaching assets)
+- full mirrors of third-party teaching assets
 - large media folders

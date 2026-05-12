@@ -27,5 +27,5 @@ dist/
 # Generated outputs
 outputs/
 
-# Private local materials (do not publish)
-legacy/
+# Optional private local materials (do not publish)
+private/

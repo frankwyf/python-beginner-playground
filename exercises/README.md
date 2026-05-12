@@ -9,9 +9,9 @@ Each exercise folder contains:
 Recommended workflow:
 
 1. Read `prompt.md`
-2. Copy `starter.py` to your own file and finish TODOs
-3. Run tests or quick checks
-4. Compare with `solution.py`
+2. Edit `starter.py` (or `starter.html`) directly and finish TODOs
+3. Run quick checks in terminal
+4. Compare with `solution.py` (or `solution.html`)
 
 You can start from:
 

@@ -11,7 +11,14 @@ PowerShell:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+如果 PowerShell 阻止激活，请先执行一次：
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
 ## 2. 推荐学习路径
@@ -35,4 +42,13 @@ python -m unittest discover -s tests -p "test_*.py"
 
 ## 4. 原始作业代码
 
-`legacy/` 目录保留了你原始课程练习的迁移版本，便于对照学习。
+本仓库仅保留可开源发布的练习与模块。
+
+迁移说明请查看：
+
+- `docs/migration_map.md`
+- `docs/migration_notes.md`
+
+## 5. 许可证
+
+本项目采用 MIT License，详见 `LICENSE`。

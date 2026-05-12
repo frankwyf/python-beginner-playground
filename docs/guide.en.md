@@ -11,7 +11,14 @@ PowerShell:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+If activation is blocked in PowerShell:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
 ## 2. Learning path
@@ -35,4 +42,13 @@ python -m unittest discover -s tests -p "test_*.py"
 
 ## 4. Use migrated originals
 
-Original coursework code is in `legacy/` for historical reference.
+This repository keeps open-source-safe exercises and modules only.
+
+For migration details, see:
+
+- `docs/migration_map.md`
+- `docs/migration_notes.md`
+
+## 5. License
+
+MIT License. See `LICENSE`.

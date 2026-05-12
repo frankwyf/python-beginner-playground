@@ -8,4 +8,7 @@ Build these functions:
 - `count_words_in_file(path)`
 - `summarise_data(path, col_index)`
 
-Reference original: `legacy/cw2/file01.py`
+Practice file suggestions:
+
+- `data/sample_traffic.txt` for numeric/text summary checks
+- your own small `.txt` files for `count_words_in_file`

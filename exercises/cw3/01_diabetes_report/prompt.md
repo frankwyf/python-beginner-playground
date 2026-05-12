@@ -7,4 +7,4 @@ Build a script that:
 - writes an HTML report table
 - optionally generates a bar chart image
 
-Reference: `legacy/cw3/diabetes.py`
+Start from `starter.py` and compare with `solution.py` after finishing.

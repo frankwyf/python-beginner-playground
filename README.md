@@ -1,6 +1,6 @@
 # Python Beginner Playground
 
-An open-source, pull-and-practice repository rebuilt from beginner coursework.
+A beginner-first Python practice repo. Clone it, open it, and start coding with minimal setup.
 
 ## Language Guides
 
@@ -8,83 +8,108 @@ An open-source, pull-and-practice repository rebuilt from beginner coursework.
 - 中文: [docs/guide.zh.md](docs/guide.zh.md)
 - 日本語: [docs/guide.ja.md](docs/guide.ja.md)
 
-## What You Can Do Here
+## What Is Inside
 
-- Pull this repo and practice each exercise with starter code.
-- Compare your answer with a reference solution.
-- Run tests for the cleaned reusable modules in `src/`.
-- Keep private reference materials locally in `legacy/` (ignored by git).
+- `exercises/`: practice tasks (`prompt.md`, `starter.py`/`starter.html`, `solution.py`/`solution.html`)
+- `src/beginner_playground/`: reusable Python modules used in tests
+- `tests/`: unit tests
+- `data/`: sample data files for file and visualization exercises
+- `docs/`: multilingual guides and migration notes
 
-## Project Layout
+## One-Click Setup (Recommended)
 
-- `exercises/`: hands-on tasks with `prompt.md`, `starter`, and `solution`
-- `legacy/`: local-only private reference materials (git ignored)
-- `src/beginner_playground/`: refactored reusable modules
-- `tests/`: unit tests for core modules
-- `docs/`: guides and migration mapping
+For a shorter beginner checklist, see [SETUP.md](SETUP.md).
 
-## Quick Start (Windows PowerShell)
+If you are new to programming, use these scripts first:
 
-### 1) Create and activate virtual environment
+- Windows: double-click [setup/setup-windows.bat](setup/setup-windows.bat)
+- macOS: double-click [setup/setup-macos.command](setup/setup-macos.command)
+- Linux: right-click and run in terminal, or run `./setup/setup-linux.sh`
+
+After setup finishes, run your first exercise:
+
+```powershell
+python exercises/cw1/01_tax_income/starter.py
+```
+
+### First-time note for macOS/Linux
+
+If the script is not executable yet, run once:
+
+```bash
+chmod +x setup/setup-macos.command setup/setup-linux.sh
+```
+
+Then run:
+
+```bash
+./setup/setup-macos.command
+./setup/setup-linux.sh
+```
+
+## Manual Setup (Fallback)
+
+### 1) Open folder in VS Code
+
+Open this repository folder in VS Code.
+
+### 2) Open Terminal in VS Code
+
+Menu: **Terminal -> New Terminal**
+
+### 3) Copy and run these commands (one block)
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-```
-
-### 2) Install dependencies
-
-```powershell
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 3) Start practicing
+If PowerShell blocks activation, run this once and retry:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+### 4) Start your first exercise
 
 1. Open [exercises/README.md](exercises/README.md)
-2. Pick one folder, such as [exercises/cw1/01_tax_income](exercises/cw1/01_tax_income)
+2. Start with [exercises/cw1/01_tax_income](exercises/cw1/01_tax_income)
 3. Read `prompt.md`
-4. Complete `starter.py`
-5. Compare with `solution.py`
+4. Edit `starter.py`
+5. Run from terminal:
 
-Fast self-test flow:
+```powershell
+python exercises/cw1/01_tax_income/starter.py
+```
 
-1. Start with `exercises/cw1/01_tax_income/starter.py`
-2. Implement TODOs and run that file directly
-3. Compare with `exercises/cw1/01_tax_income/solution.py`
-4. Repeat with one CW2 and one CW3 exercise
-
-### 4) Run tests (optional)
+### 5) Optional: run all tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 python -m unittest discover -s tests -p "test_*.py"
 ```
 
-## Migration Coverage
+## Learning Path
 
-Migration details are documented in [docs/migration_map.md](docs/migration_map.md).
+1. CW1 basics: `exercises/cw1/*`
+2. CW2 strings/files/csv: `exercises/cw2/*`
+3. CW3 data/report/web: `exercises/cw3/*`
 
-This repository includes almost all open-source-safe practice content from:
+For each exercise:
 
-- `cw 1`
-- `cw 2`
-- `cw3`
+1. Read `prompt.md`
+2. Finish `starter.*`
+3. Compare with `solution.*`
 
-## Excluded Items
+## License
 
-To reduce legal/copyright risk, these are excluded:
+This project is licensed under the MIT License.
 
-- assignment PDFs, docx, zip submission packages
-- mirrored third-party course asset bundles in `cw3/learning material/`
-- large media files
+- Full text: [LICENSE](LICENSE)
+- SPDX identifier: `MIT`
 
-## Privacy Notes For legacy
+## Notes About Source Migration
 
-- `legacy/` is ignored by git via `.gitignore`.
-- This means it stays on your local machine and is not pushed by default.
-- If a file in `legacy/` was already tracked in a git repo, untrack it once with:
-
-```powershell
-git rm -r --cached legacy
-git commit -m "Stop tracking private legacy materials"
-```
+See [docs/migration_map.md](docs/migration_map.md) and [docs/migration_notes.md](docs/migration_notes.md) for what was kept, transformed, or excluded when building this open-source-safe playground.

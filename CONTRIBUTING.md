@@ -23,6 +23,12 @@ python -m unittest discover -s tests -p "test_*.py"
 
 If you migrate additional coursework files:
 
-- copy originals into `legacy/`
 - add corresponding exercise units under `exercises/`
-- update `docs/migration_map.md`
+- add or update reusable modules under `src/beginner_playground/` when needed
+- add matching tests under `tests/`
+- update `docs/migration_map.md` and `docs/migration_notes.md`
+
+## Licensing
+
+- By contributing, you agree your contribution is released under the MIT License in this repository.
+- Do not include third-party files unless their license allows redistribution.
