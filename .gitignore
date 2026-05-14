@@ -27,5 +27,8 @@ dist/
 # Generated outputs
 outputs/
 
+# Legacy codes (DO NOT MODIFY)
+legacy/
+
 # Optional private local materials (do not publish)
 private/
